@@ -1,0 +1,1 @@
+const r={state:"xmas_state",lang:"xmas_lang",record:"xmas_record",ads:"xmas_ads",keepsakes:"xmas_keeps"};function n(e){const a=new Map;return{get(s){try{const t=e?.get(s);if(t!=null)return t}catch{}return a.get(s)??null},set(s,t){a.set(s,t);try{e?.set(s,t)}catch{}}}}export{r as K,n as s};
